@@ -1,0 +1,18 @@
+config-file = theme_colors
+
+font-family = CMU Typewriter Text
+font-size = 22
+adjust-cell-height = -6
+font-thicken = true
+font-style = Bold
+
+window-decoration = false
+
+cursor-style = block
+cursor-color = cell-foreground
+cursor-text = cell-background
+
+app-notifications = false
+
+shell-integration = none
+shell-integration-features = no-cursor
