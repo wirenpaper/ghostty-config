@@ -1,10 +1,14 @@
-config-file = theme_colors
+#config-file = theme_colors
 
 font-family = CMU Typewriter Text
-font-size = 22
-adjust-cell-height = -6
-font-thicken = true
-font-style = Bold
+font-style = SemiBold
+#font-family = "Hack Nerd Font"
+#font-family = "JetBrainsMono Nerd Font"
+#font-family = "Scheherazade New"
+font-size = 20
+#adjust-cell-height = -6
+#font-thicken = true
+#font-style = Bold
 
 window-decoration = false
 
